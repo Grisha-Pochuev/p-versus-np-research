@@ -73,3 +73,5 @@ These categories should never be merged in reports.
 ## License
 
 MIT License. See [LICENSE](LICENSE).
+
+Subscribe to my Telegram blog, where I write about psychology and much more: https://t.me/let_people_dance
